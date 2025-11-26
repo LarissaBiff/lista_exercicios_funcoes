@@ -1,0 +1,21 @@
+<script>
+    /*
+    PROBLEMA: CUMPRIMENTAR
+    Desenvolva um programa que contenha uma função que apresente um cumprimento para o usuário, mostrando a seguinte mensagem:
+    "Bom dia, Visitante!"
+    *Substitua a palavra Visitante pelo nome do usuário, que será fornecido pelo próprio usuário.
+    */
+
+    //ENTRADA
+    const nome = prompt("Digite seu nome:");
+    
+    //PROCESSAMENTO
+    function cumprimento(nome) {
+        if (!nome || !nome.trim()) return "Bom dia, Visitante!";
+        return "Bom dia, " + nome.trim() + "!";
+    }
+    let mensagem = cumprimento(nome);
+
+    //SAÍDA
+    alert(mensagem);
+</script>

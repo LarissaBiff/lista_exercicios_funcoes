@@ -1,0 +1,21 @@
+<script>
+    /*
+    PROBLEMA: ÁREA DO TRIÂNGULO
+    Desenvolva um programa que contenha uma função que calcule a área de um triângulo. A fórmula para o cálculo da área de um triângulo é a seguinte:
+    A = (b * h) / 2
+    */
+
+    //ENTRADA
+    const b = Number(prompt("Digite a base do triângulo:"));
+    const h = Number(prompt("Digite a altura do triângulo:"));
+
+    //PROCESSAMENTO
+    function areaTriangulo(base, altura) {
+        return (base * altura) / 2;
+    }
+    let area = areaTriangulo(b, h);
+    //SAÍDA
+    
+    alert(`A área do triângulo é: ${area}`);
+
+</script>
